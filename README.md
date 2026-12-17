@@ -124,7 +124,17 @@ This runs 18 Jest/Supertest tests covering registration, login, auth guards, tas
 
 ## Screenshots / Demonstration
 
-> TODO: add 3-4 screenshots here (register/login screen, dashboard with tasks + stats, filtering in action) and/or a short screen recording link, after running the app locally with `npm run dev` in both `backend/` and `frontend/`.
+**Login**
+
+![Login screen](docs/screenshots/login.png)
+
+**Register**
+
+![Register screen](docs/screenshots/register.png)
+
+**Dashboard** — stats bar, new task form, filters, and a task in the list
+
+![Dashboard with stats and a task](docs/screenshots/dashboard.png)
 
 ## Known Limitations
 
